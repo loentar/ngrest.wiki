@@ -1,5 +1,3 @@
-# Installation guide with screenshots
-
 Currently only Linux supported, but there are plans to extend support for other popular operating systems.
 
 To install ngrest, open terminal and copy-paste:
