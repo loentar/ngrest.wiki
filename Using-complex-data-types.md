@@ -101,7 +101,7 @@ Person p = {
   "id": 12,
   "name": "John Smith",
   "email": "johnsmith@example.org",
-  emailConfirmed: true,
+  "emailConfirmed": true,
   "age": 21, // age
   "jobType": "Employee",
   "rating": 1.0
@@ -159,7 +159,10 @@ std::list&lt;Simple&gt; l = {{1, "One"}, {2, "Two"}};
 
       <td>
 <pre>
-[{"id": 1, "name": "One"}, {"id": 2, "name": "Two"}]
+[
+  {"id": 1, "name": "One"},
+  {"id": 2, "name": "Two"}
+]
 </pre>
       </td>
     </tr>
