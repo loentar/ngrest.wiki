@@ -3,12 +3,12 @@ ngrest is a simple C++ REST framework. It has small footprint, extremely fast an
 
 Here you can find some useful documentation:
 
-** Installation **
+**Installation**
 
 * [[Installation guide with screenshots]]
 * [[Installation guide with screenshots Windows]]
 
-** Create and manage services **
+**Create and manage services**
 
 * [[Creating and starting a project guide with screenshots]]
 * [[Example of ngrest service with using the complex types]]
@@ -16,6 +16,6 @@ Here you can find some useful documentation:
 * [[Using Nullable]]
 
 
-** ngrest extensions **
+**ngrest extensions**
 
-  (https://github.com/loentar/ngrest-db#quick-tour)[ngrest-db] Extesion to work with DBMS.
+  [ngrest-db Small and easy in use ORM to access to relational databases](https://github.com/loentar/ngrest-db#ngrest-db) 
