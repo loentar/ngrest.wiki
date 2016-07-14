@@ -12,13 +12,13 @@ sudo apt-get install libapr1-dev apache2-dev
 
 ```
 touch ~/.ngrest/ngrest/CMakeLists.txt; make -C ~/.ngrest/ngrest-build
-ls ~/.ngrest/ngrest-build/deploy/share/ngrest/modules/mod_ngrest.so
+ls ~/.ngrest/ngrest-build/deploy/share/ngrest/modules/apache2/mod_ngrest.so
 ```
 
 You should see full path to ngrest module, not the "No such file or directory" error:
 
 ```
-/home/user/.ngrest/ngrest-build/deploy/share/ngrest/modules/mod_ngrest.so
+/home/user/.ngrest/ngrest-build/deploy/share/ngrest/modules/apache2/mod_ngrest.so
 ```
 
 #### Install ngrest module configuration
@@ -32,7 +32,7 @@ sudo cp ~/.ngrest/ngrest/modules/apache2/conf/ngrest.* /etc/apache2/mods-availab
 Edit `/etc/apache2/mods-available/ngrest.load` setting correct ngrest module location, e.g. replace `YOUR_USERNAME` with your username, for example:
 
 ```
-LoadModule ngrest_module /home/user/.ngrest/ngrest-build/deploy/share/ngrest/modules/mod_ngrest.so
+LoadModule ngrest_module /home/user/.ngrest/ngrest-build/deploy/share/ngrest/modules/apache2/mod_ngrest.so
 ```
 
 Edit `/etc/apache2/mods-available/ngrest.conf` and set path where your ngrest services is stored, for example:
