@@ -7,6 +7,7 @@ Here you can find some useful documentation:
 
 * [[Installation guide with screenshots]]
 * [[Installation guide with screenshots Windows]]
+* [[Deploy ngrest under Apache2 Web Server]]
 
 **Create and manage services**
 
