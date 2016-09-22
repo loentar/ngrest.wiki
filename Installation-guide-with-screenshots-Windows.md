@@ -35,13 +35,13 @@ Add to MinGW, Git and CMake utilites to PATH environment variable, this is requi
 
 For 32-bit OS:
 ```
-%USERPROFILE%\Application Data\ngrest\bin;C:\MinGW\bin;C:\MinGW\msys\1.0\bin;c:\Program Files\Git\bin;c:\Program Files\CMake\bin
+%USERPROFILE%\Application Data\ngrest\bin;C:\MinGW\bin;C:\MinGW\msys\1.0\bin;c:\Program Files\CMake\bin
 
 ```
 
 For 64-bit OS:
 ```
-%USERPROFILE%\Application Data\ngrest\bin;C:\MinGW\bin;C:\MinGW\msys\1.0\bin;c:\Program Files\Git\bin;C:\Program Files (x86)\CMake\bin
+%USERPROFILE%\Application Data\ngrest\bin;C:\MinGW\bin;C:\MinGW\msys\1.0\bin;C:\Program Files (x86)\CMake\bin
 
 ```
 
@@ -67,12 +67,6 @@ If you see FAILED, please check PATH environment variable.
 ## 5. install ngrest
 
 Copy and paste the line to the terminal window:
-
-```
-wget -qO- http://bit.ly/ngrest | bash
-```
-
-If nothing happen when you started this, try to remove `q` from `-qO-` option to see error log. If error related to sertificate you may try to disable certificate checking:
 
 ```
 wget --no-check-certificate -qO- http://bit.ly/ngrest | bash
