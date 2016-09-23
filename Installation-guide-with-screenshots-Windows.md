@@ -31,7 +31,7 @@ Install selected packets by clicking menu "Installation" -> "Apply changes"
 
 ## 4. Add tools to path
 
-Add to MinGW, Git and CMake utilites to PATH environment variable, this is required for install and work. Please note Git path must be *after* MinGW.
+Add to MinGW and CMake utilites to PATH environment variable, this is required for install and work.
 
 For 32-bit OS:
 ```
