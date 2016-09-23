@@ -20,6 +20,9 @@ Here you can find some useful documentation:
 * [[Using Nullable]]
 
 
+**Misc**
+* [[Standalone HTTP server]]
+
 **ngrest extensions**
 
   [ngrest-db Small and easy in use ORM to access to relational databases](https://github.com/loentar/ngrest-db#ngrest-db) 
