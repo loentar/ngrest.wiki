@@ -48,7 +48,7 @@ For 64-bit OS:
 ![mingw 02](screenshots/mingw2.png)
 
 
-After changing PATH environment make sure it works: Press <Win>+R and type `bash`, terminal window must appear. 
+After changing PATH environment make sure it works: Press [Win]+R and type `bash`, terminal window must appear. 
 
 ![mingw 03](screenshots/mingw3.png)
 
