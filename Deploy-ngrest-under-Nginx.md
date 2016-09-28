@@ -9,7 +9,7 @@ Nginx 1.9.11 is required. If you already have Nginx version >= 1.9.11 installed,
 ```
 sudo add-apt-repository ppa:nginx/stable
 # to enable source package
-sudo sed 's/# //' /etc/apt/sources.list.d/nginx-stable-*.list
+sudo sed -i 's/# //' /etc/apt/sources.list.d/nginx-stable-*.list
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install nginx
