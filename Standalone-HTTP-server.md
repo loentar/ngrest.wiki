@@ -2,7 +2,7 @@ It's possible to run your services with executable without using ngrestserver or
 
 ## Download example
 
-[Here](https://github.com/loentar/ngrest/files/489242/calc-standalone.zip) is the working example on how to create standalone server.
+[Here](https://github.com/loentar/ngrest/files/503878/calc-standalone.zip) is the working example on how to create standalone server.
 
 
 ## Unpack, build and start
