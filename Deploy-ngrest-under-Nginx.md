@@ -28,7 +28,11 @@ cd nginx-*
 nginx -V 2>&1 | tr ' '  '\n' | grep -- --with | egrep -v -- '--with-(cc|ld)' | xargs ./configure
 ```
 
-You may need to install additional development packages to build nginx.
+You may need to install additional development packages to build nginx. Usually:
+
+```
+sudo apt-get install libxml2-dev libxslt-dev libgd-dev libgeoip-dev
+```
 
 #### Make sure ngrest module is compiled
 
