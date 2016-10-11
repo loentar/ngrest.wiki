@@ -63,7 +63,7 @@ location ~ /(ngrest|echo) {
 }
 ```
 
-Adjust path after `ngrest` handler name to actial path to services.
+Adjust path after `ngrest` handler name to actual path to services.
 
 Also you need to edit `location` directive setting regex to all your bound ngrest service resource paths.
 Please read explanation [here](https://github.com/loentar/ngrest/wiki/Deploy-ngrest-under-Apache2-Web-Server#edit-ngrest-module-configuration).
