@@ -3,6 +3,10 @@ ngrest is a simple C++ REST framework. It has small footprint, extremely fast an
 
 Here you can find some useful documentation:
 
+**Help**
+
+* [Help index for ngrest script](https://github.com/loentar/ngrest/wiki/ngrest-script)
+
 **Installation**
 
 * [[Installation guide with screenshots]]
