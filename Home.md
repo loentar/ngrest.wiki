@@ -24,6 +24,8 @@ Here you can find some useful documentation:
 * [[Using Nullable]]
 * [[Using event loop]]
 
+**Filters**
+* [[Filters reference]]
 
 **Misc**
 * [[Standalone HTTP server]]
