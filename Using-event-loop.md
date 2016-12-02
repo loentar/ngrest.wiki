@@ -2,6 +2,8 @@ It's possible to perform heavy operations from another thread and perform respon
 
 > Please note, to make posting tasks from another thread possible, ngrest must be compiled with option `WITH_THREAD_LOCK=1`. You must have this environment variable when you installing ngrest.
 
+> Currently event loop is only supported with simple ngrest server.
+
 Long synchronous operation can be performed without blocking event look like that:
 
 ```
