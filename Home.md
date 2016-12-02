@@ -22,6 +22,7 @@ Here you can find some useful documentation:
 * [[Example of ngrest service with using the complex types]]
 * [[Using complex data types]]
 * [[Using Nullable]]
+* [[Using event loop]]
 
 
 **Misc**
