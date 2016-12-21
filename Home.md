@@ -29,7 +29,8 @@ Here you can find some useful documentation:
 
 **Misc**
 * [[Standalone HTTP server]]
+* [[Deploy and undeploy services at runtime]]
 
 **ngrest extensions**
 
-  [ngrest-db Small and easy in use ORM to access to relational databases](https://github.com/loentar/ngrest-db#ngrest-db) 
+* [ngrest-db Small and easy in use ORM to access to relational databases](https://github.com/loentar/ngrest-db#ngrest-db) 
