@@ -1,6 +1,6 @@
 To manage services at runtime you can use `ngrest::Deployment` class.
 
-An example on how to use it can be downloaded here:
+An example on how to use it can be [downloaded here](https://github.com/loentar/ngrest/wiki/assets/server.tar.bz2).
 
 Unpack and build example:
 
