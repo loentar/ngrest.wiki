@@ -30,7 +30,7 @@ Requests/sec: 140656.11
 Transfer/sec:     20.79MB
 ```
 
-## mod_ngrest under nginx (mpm-prefork)
+## mod_ngrest under apache2 (mpm-prefork)
 ```
 $ wrk -t8 -c256 -d30s http://localhost/plaintext
 Running 30s test @ http://localhost/plaintext
