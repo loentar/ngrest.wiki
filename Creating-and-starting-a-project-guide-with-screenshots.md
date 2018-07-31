@@ -41,3 +41,13 @@ Enter something into "text" field and click "Submit".
 Result of echo operation:
 
 > ![screenshot 09](screenshots/09.png)
+
+
+## Adding new services into the project
+
+You can add new services into existing project by using `addservice` command.
+
+```
+ngrest addservice Extra
+```
+
