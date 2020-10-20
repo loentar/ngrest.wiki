@@ -13,6 +13,7 @@ Here you can find some useful documentation:
 * [[Installation guide with screenshots Windows]]
 * [[Installation guide with screenshots OSX]]
 * [[Build ngrest from source code]]
+* [[Create and run a service manually]]
 * [[Deploy ngrest under Apache2 Web Server]]
 * [[Deploy ngrest under Nginx]]
 
