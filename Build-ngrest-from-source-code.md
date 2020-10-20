@@ -1,39 +1,56 @@
-This is HOWTO build ngrest from source code without using ngrest installer.
+How to build ngrest from source code without using ngrest installer.
 
 ## Install dependencies 
 
-To build ngrest you must have git, CMake and GCC installed. To install it:
+First make sure you have git, CMake and GCC installed. If you unsure just start this:
 
 ```
-sudo apt-get install git cmake g++
+sudo apt install git cmake g++
 ```
+
+This command is for Debian/Ubuntu APT packet manager and may differ for other distributions OS.
+
 
 ## Clone source code
 
 ```
-mkdir -p ~/install/ngrest
-cd ~/install/ngrest
+mkdir -p ~/install
+cd ~/install
 https://github.com/loentar/ngrest.git
 ```
 
 ## Build
 
 ```
-mkdir -p build
-cd build
-cmake -DCMAKE_BUILD_TYPE=DEBUG -DWITH_EXAMPLES=1 ../ngrest
-make
+mkdir -p ~/ngrest-build
+cd ~/ngrest-build
+cmake ../ngrest -DCMAKE_INSTALL_PREFIX=/opt/ngrest -DCMAKE_BUILD_TYPE=DEBUG -DWITH_EXAMPLES=1 -DWITH_TESTS=1
+make 
 ```
 
-The `-DCMAKE_BUILD_TYPE=DEBUG` flag is to build debug version. Omit this flag to build release version.
+`-DCMAKE_INSTALL_PREFIX=/opt/ngrest` specifies the installation directory.
 
-The `-DWITH_EXAMPLES=1` flag is to build examples.
+To build debug version use `-DCMAKE_BUILD_TYPE=DEBUG`.
+
+The `-DWITH_EXAMPLES=1` and `-DWITH_TESTS=1` arguments enable examples and tests respectively.
+
+
+## Run tests
+
+```
+make test
+```
+
+## Install
+```
+make install
+```
 
 ## Start ngrest server
 
 ```
-cd deploy/bin
+cd /opt/ngrest/bin
 ./ngrestserver
 ```
 
-Open ngrest services tester in web browser: http://localhost:9098/ngrest/services .
+Now you can try it from web browser: http://localhost:9098/ngrest/services .
