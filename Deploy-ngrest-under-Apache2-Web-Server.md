@@ -42,6 +42,8 @@ Edit `/etc/apache2/mods-available/ngrest.conf` and set path where your ngrest se
 
   # path to deploy ngrest services from
   ServicesPath /home/user/.ngrest/ngrest-build/deploy/share/ngrest/services
+  # optional path to deploy ngrest filters from, if not set, no filters get deployed
+  #FiltersPath /home/user/.ngrest/ngrest-build/deploy/share/ngrest/filters
 
   # location regex on which ngrest is bound.
   # this will bind /ngrest and /echo locations
